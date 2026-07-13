@@ -1,0 +1,9 @@
+.venv/
+__pycache__/
+*.pyc
+.pio/
+.vscode/.browse.c_cpp.db*
+*.code-workspace
+firebase-sa.json
+.env
+.DS_Store

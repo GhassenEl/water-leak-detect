@@ -1,0 +1,22 @@
+{
+  "rules": {
+    "waterLeak": {
+      ".read": "auth != null",
+      ".write": "auth != null",
+      "alerts": {
+        ".read": "auth != null",
+        ".write": "auth != null"
+      },
+      "$device": {
+        "latest": {
+          ".validate": "newData.hasChildren(['leak', 'device'])"
+        },
+        "history": {
+          "$pushId": {
+            ".validate": "newData.hasChildren(['leak'])"
+          }
+        }
+      }
+    }
+  }
+}

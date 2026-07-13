@@ -1,0 +1,15 @@
+{
+  "waterLeak": {
+    "esp32-leak-01": {
+      "latest": {
+        "device": "esp32-leak-01",
+        "leak": false,
+        "moisture": 12,
+        "rssi": -55,
+        "alarm": false,
+        "receivedAt": "2026-07-13T00:00:00Z"
+      }
+    },
+    "alerts": {}
+  }
+}
